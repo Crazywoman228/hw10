@@ -1,0 +1,95 @@
+h2 {
+  color: red; /*color*/
+  background-color: #fff;
+}
+body {
+  background-color: #e7e7e7;
+}
+h3_ {
+  color: green;
+}
+
+.header-link {
+  display: inline-block;
+  border: 2px dotted rgb(23, 206, 75);
+  padding-top: 5px;
+  padding-right: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  /* padding: 5px; */
+  margin-right: 10px; /*margin - zovnishniy vistup☠️*/
+}
+
+.header-link:hover {
+  border: 2px dotted rgb(255, 7, 7);
+}
+
+.image {
+  width: 250px;
+  height: 250px;
+  display: block;
+}
+
+button {
+  display: inline-block;
+  border: dotted 2px rgb(210, 216, 121);
+  padding-top: 10px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  padding-left: 40px;
+  background-color: #c4bb50;
+} /*HW*/
+
+button:hover {
+  border: 2px dotted rgb(159, 74, 74);
+  background-color: #976f21;
+} /*HW*/
+
+.btn {
+  background-color: #b75959;
+  color: #eaba87;
+}
+
+.btn:hover,
+.btn:focus {
+  outline: 2px solid rgb(165, 67, 67);
+  background-color: #c39b69;
+  color: #5b3636;
+}
+
+p {
+  font-size: 18px;
+}
+
+.title-dyadyaxochetyotyu {
+  font-size: 16px; /*розмір шрифтів*/
+  font-weight: 300; /*жирність шрифтв*/
+
+  font-style: italic; /*курсив (ну типо згинає)*/
+
+  /*text-transform: capitalize; /*нічого*/
+  /* text-transform: lowercase;  /* всі маленькими*/
+  /*text-transform: uppercase;  /* всі великі*/
+
+  /*text-align: center; /*в середину*/
+  /*text-align: right; 
+  /*text-align: left;               */
+  /*text-align: justify; /*розтяговать*/
+}
+
+.list {
+  display: flex;
+  outline: solid rgb(223, 167, 167);
+  justify-content: center;
+
+  gap: 30px;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+.items {
+  background-color: rgb(95, 172, 172);
+  width: 200px;
+}
